@@ -1,0 +1,6 @@
+'Angel Fish', 'Blue Tang', 'Electric Yellow Cichlid', 'Yellow Tang',
+    'Green Zebra Fish','Black Sea Sprat', 'Gilt Head Bream', 'Horse Mackerel', 'Red Mullet', 
+    'Red Sea Bream', 'Sea Bass', 'Shrimp',
+    'Spot-banded Butterflyfish','Striped Red Mullet', 'Trout','Clown Fish',
+    'Goldfish', 'Dwarf Gourami', 'Moorish Idol', 'Balloon Mollyfish',
+    'Ribboned Sweetlips', 'Four Stripe Damselfish'

@@ -1,0 +1,8 @@
+tensorflow==2.15.0
+numpy
+scipy
+scikit-learn
+fastapi
+uvicorn
+python-multipart
+pillow

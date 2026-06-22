@@ -1,0 +1,12 @@
+dataset_final/
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.vscode/
+.env
+serviceAccountKey.json
+saved_models/
+*.h5
+*.keras
